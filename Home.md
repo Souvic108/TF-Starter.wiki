@@ -1,0 +1,1 @@
+1. Class-based TF Network creation in python and testing using DIGITS database.
